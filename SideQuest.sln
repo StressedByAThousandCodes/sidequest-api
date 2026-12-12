@@ -31,6 +31,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Geography", "Geography", "{
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Modules.Geography.Tests", "tests\Modules\Geography\SideQuest.Modules.Geography.Tests\SideQuest.Modules.Geography.Tests.csproj", "{FA36E905-BFF6-432C-90EB-6F3F7CF6602C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.ArchitectureTests", "tests\SideQuest.ArchitectureTests\SideQuest.ArchitectureTests.csproj", "{9438F03E-F7FE-48CA-87B5-62F00FD57B52}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -125,6 +127,18 @@ Global
 		{FA36E905-BFF6-432C-90EB-6F3F7CF6602C}.Release|x64.Build.0 = Release|Any CPU
 		{FA36E905-BFF6-432C-90EB-6F3F7CF6602C}.Release|x86.ActiveCfg = Release|Any CPU
 		{FA36E905-BFF6-432C-90EB-6F3F7CF6602C}.Release|x86.Build.0 = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|x64.Build.0 = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Debug|x86.Build.0 = Debug|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|x64.ActiveCfg = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|x64.Build.0 = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|x86.ActiveCfg = Release|Any CPU
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -142,5 +156,6 @@ Global
 		{D7DC9B74-6BC4-2470-2038-1E57C2DCB73B} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 		{0CDCB30B-80DC-26B9-D619-4FCABDE38254} = {D7DC9B74-6BC4-2470-2038-1E57C2DCB73B}
 		{FA36E905-BFF6-432C-90EB-6F3F7CF6602C} = {0CDCB30B-80DC-26B9-D619-4FCABDE38254}
+		{9438F03E-F7FE-48CA-87B5-62F00FD57B52} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
