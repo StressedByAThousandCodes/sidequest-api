@@ -24,6 +24,10 @@
     <ProjectReference Include="..\..\src\Modules\Geography\SideQuest.Modules.Geography.Application\SideQuest.Modules.Geography.Application.csproj" />
     <ProjectReference Include="..\..\src\Modules\Geography\SideQuest.Modules.Geography.Infrastructure\SideQuest.Modules.Geography.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\Modules\Geography\SideQuest.Modules.Geography.Api\SideQuest.Modules.Geography.Api.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Domain\SideQuest.Modules.Identity.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Application\SideQuest.Modules.Identity.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Infrastructure\SideQuest.Modules.Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Api\SideQuest.Modules.Identity.Api.csproj" />
   </ItemGroup>
 
 </Project>
