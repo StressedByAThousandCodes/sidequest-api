@@ -21,6 +21,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\..\..\src\Modules\Identity\SideQuest.Modules.Identity.Domain\SideQuest.Modules.Identity.Domain.csproj" />
     <ProjectReference Include="..\..\..\..\src\BuildingBlocks\SideQuest.BuildingBlocks\SideQuest.BuildingBlocks.csproj" />
+    <ProjectReference Include="..\..\..\..\src\Modules\Identity\SideQuest.Modules.Identity.Application\SideQuest.Modules.Identity.Application.csproj" />
   </ItemGroup>
 
 </Project>
