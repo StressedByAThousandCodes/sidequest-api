@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Api", "src\SideQuest.Api\SideQuest.Api.csproj", "{D1D9A979-CBFA-4F2B-80E1-C589724FF776}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{90298CBA-BD6F-3A0A-69D5-97CAD7B05E7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.BuildingBlocks", "src\BuildingBlocks\SideQuest.BuildingBlocks\SideQuest.BuildingBlocks.csproj", "{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,11 +33,25 @@ Global
 		{D1D9A979-CBFA-4F2B-80E1-C589724FF776}.Release|x64.Build.0 = Release|Any CPU
 		{D1D9A979-CBFA-4F2B-80E1-C589724FF776}.Release|x86.ActiveCfg = Release|Any CPU
 		{D1D9A979-CBFA-4F2B-80E1-C589724FF776}.Release|x86.Build.0 = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|x64.Build.0 = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Debug|x86.Build.0 = Debug|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|x64.ActiveCfg = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|x64.Build.0 = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|x86.ActiveCfg = Release|Any CPU
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{D1D9A979-CBFA-4F2B-80E1-C589724FF776} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{90298CBA-BD6F-3A0A-69D5-97CAD7B05E7E} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{3FF8C121-D921-44D5-BCD2-AAFFF4CC6EC1} = {90298CBA-BD6F-3A0A-69D5-97CAD7B05E7E}
 	EndGlobalSection
 EndGlobal
