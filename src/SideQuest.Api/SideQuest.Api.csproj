@@ -11,4 +11,9 @@
     <PackageReference Include="Microsoft.OpenApi" Version="2.7.5" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Modules\Geography\SideQuest.Modules.Geography.Infrastructure\SideQuest.Modules.Geography.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Geography\SideQuest.Modules.Geography.Api\SideQuest.Modules.Geography.Api.csproj" />
+  </ItemGroup>
+
 </Project>
