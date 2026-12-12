@@ -5,7 +5,11 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddOpenApi();
 builder.Services.AddGeographyModule();
-builder.Services.AddIdentityModule();
+
+
+var connectionString = builder.Configuration.GetConnectionString("SideQuest")
+    ?? "Host=localhost;Database=sidequest";
+builder.Services.AddIdentityModule(connectionString);
 
 var app = builder.Build();
 
