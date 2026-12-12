@@ -14,6 +14,8 @@
   <ItemGroup>
     <ProjectReference Include="..\Modules\Geography\SideQuest.Modules.Geography.Infrastructure\SideQuest.Modules.Geography.Infrastructure.csproj" />
     <ProjectReference Include="..\Modules\Geography\SideQuest.Modules.Geography.Api\SideQuest.Modules.Geography.Api.csproj" />
+    <ProjectReference Include="..\Modules\Identity\SideQuest.Modules.Identity.Infrastructure\SideQuest.Modules.Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Identity\SideQuest.Modules.Identity.Api\SideQuest.Modules.Identity.Api.csproj" />
   </ItemGroup>
 
 </Project>
