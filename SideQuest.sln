@@ -47,6 +47,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Identity", "Identity", "{AC
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Modules.Identity.Tests", "tests\Modules\Identity\SideQuest.Modules.Identity.Tests\SideQuest.Modules.Identity.Tests.csproj", "{00566224-5B35-41F5-B0A0-30AC3BAC0D44}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Modules.Identity.IntegrationTests", "tests\Modules\Identity\SideQuest.Modules.Identity.IntegrationTests\SideQuest.Modules.Identity.IntegrationTests.csproj", "{7A62627F-F359-4E86-872C-88161A3CE5DE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -213,6 +215,18 @@ Global
 		{00566224-5B35-41F5-B0A0-30AC3BAC0D44}.Release|x64.Build.0 = Release|Any CPU
 		{00566224-5B35-41F5-B0A0-30AC3BAC0D44}.Release|x86.ActiveCfg = Release|Any CPU
 		{00566224-5B35-41F5-B0A0-30AC3BAC0D44}.Release|x86.Build.0 = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|x64.Build.0 = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Debug|x86.Build.0 = Debug|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x64.ActiveCfg = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x64.Build.0 = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x86.ActiveCfg = Release|Any CPU
+		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -238,5 +252,6 @@ Global
 		{A3C2A7B2-1BB0-479C-873A-971077C73390} = {0EC62A1A-9858-3A60-8A0C-FC9AACFA2EC7}
 		{ACB2D19B-6984-27D8-539C-F209B7C78BA5} = {D7DC9B74-6BC4-2470-2038-1E57C2DCB73B}
 		{00566224-5B35-41F5-B0A0-30AC3BAC0D44} = {ACB2D19B-6984-27D8-539C-F209B7C78BA5}
+		{7A62627F-F359-4E86-872C-88161A3CE5DE} = {ACB2D19B-6984-27D8-539C-F209B7C78BA5}
 	EndGlobalSection
 EndGlobal
