@@ -1,4 +1,6 @@
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using SideQuest.Modules.Geography.Infrastructure.Persistence;
 
 namespace SideQuest.Modules.Geography.Infrastructure;
 
@@ -8,8 +10,17 @@ namespace SideQuest.Modules.Geography.Infrastructure;
 /// </summary>
 public static class GeographyModule
 {
-    public static IServiceCollection AddGeographyModule(this IServiceCollection services)
+    public static IServiceCollection AddGeographyModule(
+        this IServiceCollection services,
+        string connectionString)
     {
+        services.AddDbContext<GeographyDbContext>(options =>
+            options.UseNpgsql(connectionString, npgsql =>
+            {
+                npgsql.UseNetTopologySuite();
+                npgsql.MigrationsHistoryTable("__ef_migrations_history", GeographyDbContext.Schema);
+            }));
+
         return services;
     }
 }

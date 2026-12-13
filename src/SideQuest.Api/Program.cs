@@ -9,7 +9,7 @@ builder.Services.AddOpenApi();
 var connectionString = builder.Configuration.GetConnectionString("SideQuest")
     ?? "Host=localhost;Database=sidequest";
 
-builder.Services.AddGeographyModule();
+builder.Services.AddGeographyModule(connectionString);
 builder.Services.AddIdentityModule(connectionString);
 
 var app = builder.Build();
