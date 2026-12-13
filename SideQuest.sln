@@ -49,6 +49,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Modules.Identity.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Modules.Identity.IntegrationTests", "tests\Modules\Identity\SideQuest.Modules.Identity.IntegrationTests\SideQuest.Modules.Identity.IntegrationTests.csproj", "{7A62627F-F359-4E86-872C-88161A3CE5DE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SideQuest.Api.Tests", "tests\SideQuest.Api.Tests\SideQuest.Api.Tests.csproj", "{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -227,6 +229,18 @@ Global
 		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x64.Build.0 = Release|Any CPU
 		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x86.ActiveCfg = Release|Any CPU
 		{7A62627F-F359-4E86-872C-88161A3CE5DE}.Release|x86.Build.0 = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|x64.Build.0 = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Debug|x86.Build.0 = Debug|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|x64.ActiveCfg = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|x64.Build.0 = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|x86.ActiveCfg = Release|Any CPU
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -253,5 +267,6 @@ Global
 		{ACB2D19B-6984-27D8-539C-F209B7C78BA5} = {D7DC9B74-6BC4-2470-2038-1E57C2DCB73B}
 		{00566224-5B35-41F5-B0A0-30AC3BAC0D44} = {ACB2D19B-6984-27D8-539C-F209B7C78BA5}
 		{7A62627F-F359-4E86-872C-88161A3CE5DE} = {ACB2D19B-6984-27D8-539C-F209B7C78BA5}
+		{AB01D170-F6EF-4E86-B4E9-361C28BE30B5} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
