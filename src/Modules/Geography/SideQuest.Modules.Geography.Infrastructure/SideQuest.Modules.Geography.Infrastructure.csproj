@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SideQuest.Modules.Geography.Application\SideQuest.Modules.Geography.Application.csproj" />
+    <ProjectReference Include="..\SideQuest.Modules.Geography.Contracts\SideQuest.Modules.Geography.Contracts.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,6 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
-using SideQuest.Modules.Geography.Application.Areas;
-using SideQuest.Modules.Geography.Domain.Areas;
+using SideQuest.Modules.Geography.Contracts;
 
 namespace SideQuest.Modules.Geography.IntegrationTests;
 
@@ -54,7 +53,7 @@ public class AreaLookupTests(GeographyDatabaseFixture fixture)
 
         Assert.NotNull(a);
         Assert.NotNull(b);
-        Assert.Equal(AreaLevel.Unit, a.Level);
+                Assert.Equal("Unit", a.Level);
         Assert.NotNull(a.ParentId);
         Assert.Equal(a.ParentId, b.ParentId);
     }

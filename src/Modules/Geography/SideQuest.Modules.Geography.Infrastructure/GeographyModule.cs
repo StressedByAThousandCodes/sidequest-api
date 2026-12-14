@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
-using SideQuest.Modules.Geography.Application.Areas;
+using SideQuest.Modules.Geography.Contracts;
 using SideQuest.Modules.Geography.Infrastructure.Persistence;
 
 namespace SideQuest.Modules.Geography.Infrastructure;

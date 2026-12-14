@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using NetTopologySuite.Geometries;
-using SideQuest.Modules.Geography.Application.Areas;
+using SideQuest.Modules.Geography.Contracts;
 using SideQuest.Modules.Geography.Domain.Areas;
 
 namespace SideQuest.Modules.Geography.Infrastructure.Persistence;
@@ -27,12 +27,16 @@ internal sealed class AreaLookup(GeographyDbContext db) : IAreaLookup
         // countries are parents, so they are never returned. The spatial index
         // makes the Intersects check fast. If two areas touch at exactly the same
         // point, the smaller one wins, and then the lower Id, so the answer is stable.
-        return await db.Areas
+        var found = await db.Areas
             .Where(a => (a.Level == AreaLevel.Unit || a.Level == AreaLevel.Water)
                 && EF.Property<MultiPolygon>(a, AreaConfiguration.BoundaryProperty).Intersects(point))
             .OrderBy(a => a.LandAreaKm2)
             .ThenBy(a => a.Id)
-            .Select(a => new AreaMatch(a.Id, a.Name, a.Level, a.ParentId))
+            .Select(a => new { a.Id, a.Name, a.Level, a.ParentId })
             .FirstOrDefaultAsync(cancellationToken);
+
+        return found is null
+            ? null
+            : new AreaMatch(found.Id, found.Name, found.Level.ToString(), found.ParentId);
     }
 }

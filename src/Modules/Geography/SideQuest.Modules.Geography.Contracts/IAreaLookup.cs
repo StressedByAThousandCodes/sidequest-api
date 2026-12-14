@@ -1,13 +1,13 @@
-using SideQuest.Modules.Geography.Domain.Areas;
-
-namespace SideQuest.Modules.Geography.Application.Areas;
-
-/// <summary>The area that a GPS point falls in.</summary>
-public sealed record AreaMatch(Guid Id, string Name, AreaLevel Level, Guid? ParentId);
+namespace SideQuest.Modules.Geography.Contracts;
 
 /// <summary>
-/// Answers "which area is this GPS point in?" The database implementation
-/// (PostGIS) lives in the Infrastructure layer.
+/// The area that a GPS point falls in. Level is the name of the area's level,
+/// such as "Unit" or "Water", so other modules do not depend on Geography's internals.
+/// </summary>
+public sealed record AreaMatch(Guid Id, string Name, string Level, Guid? ParentId);
+
+/// <summary>
+/// The question other modules may ask Geography: "which area is this GPS point in?"
 /// </summary>
 public interface IAreaLookup
 {

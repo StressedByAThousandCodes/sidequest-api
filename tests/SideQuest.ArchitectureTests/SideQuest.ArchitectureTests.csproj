@@ -28,6 +28,11 @@
     <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Application\SideQuest.Modules.Identity.Application.csproj" />
     <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Infrastructure\SideQuest.Modules.Identity.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\Modules\Identity\SideQuest.Modules.Identity.Api\SideQuest.Modules.Identity.Api.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Exploration\SideQuest.Modules.Exploration.Domain\SideQuest.Modules.Exploration.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Exploration\SideQuest.Modules.Exploration.Application\SideQuest.Modules.Exploration.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Exploration\SideQuest.Modules.Exploration.Infrastructure\SideQuest.Modules.Exploration.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Exploration\SideQuest.Modules.Exploration.Api\SideQuest.Modules.Exploration.Api.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Geography\SideQuest.Modules.Geography.Contracts\SideQuest.Modules.Geography.Contracts.csproj" />
   </ItemGroup>
 
 </Project>

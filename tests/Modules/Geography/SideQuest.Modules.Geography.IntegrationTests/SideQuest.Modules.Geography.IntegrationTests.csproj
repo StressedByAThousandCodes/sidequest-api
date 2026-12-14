@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\..\src\Modules\Geography\SideQuest.Modules.Geography.Infrastructure\SideQuest.Modules.Geography.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\..\src\Modules\Geography\SideQuest.Modules.Geography.Contracts\SideQuest.Modules.Geography.Contracts.csproj" />
   </ItemGroup>
 
 </Project>
