@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using SideQuest.Modules.Geography.Application.Areas;
 using SideQuest.Modules.Geography.Infrastructure.Persistence;
 
 namespace SideQuest.Modules.Geography.Infrastructure;
@@ -20,6 +21,8 @@ public static class GeographyModule
                 npgsql.UseNetTopologySuite();
                 npgsql.MigrationsHistoryTable("__ef_migrations_history", GeographyDbContext.Schema);
             }));
+
+        services.AddScoped<IAreaLookup, AreaLookup>();
 
         return services;
     }
