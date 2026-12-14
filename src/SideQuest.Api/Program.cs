@@ -1,4 +1,5 @@
 using SideQuest.Modules.Geography.Infrastructure;
+using SideQuest.Modules.Geography.Infrastructure.Persistence;
 using SideQuest.Modules.Identity.Api;
 using SideQuest.Modules.Identity.Infrastructure;
 
@@ -20,6 +21,30 @@ if (app.Environment.IsDevelopment())
 
     // DEVELOPMENT ONLY: signs a user in without verifying any token.
     app.MapDevSignInEndpoint();
+
+    // DEVELOPMENT ONLY: fake test areas around a point kept in user secrets.
+    var seedLatitude = app.Configuration.GetValue<double?>("DevSeed:CenterLatitude");
+    var seedLongitude = app.Configuration.GetValue<double?>("DevSeed:CenterLongitude");
+
+    if (seedLatitude is not null && seedLongitude is not null)
+    {
+        try
+        {
+            using var scope = app.Services.CreateScope();
+            var db = scope.ServiceProvider.GetRequiredService<GeographyDbContext>();
+            var seeded = await DevAreaSeeder.SeedAsync(db, seedLatitude.Value, seedLongitude.Value);
+
+            app.Logger.LogInformation(
+                seeded
+                    ? "Seeded development test areas."
+                    : "Development test areas already exist; nothing seeded.");
+        }
+        catch (Exception ex)
+        {
+            // The API should still start if the database is not ready.
+            app.Logger.LogWarning(ex, "Could not seed development test areas.");
+        }
+    }
 }
 
 app.UseHttpsRedirection();
